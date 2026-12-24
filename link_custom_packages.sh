@@ -19,6 +19,7 @@ RESTORE_PACKAGES="${RESTORE_PACKAGES:-}"
 SEARCH_PATHS=(
     "$OPENWRT_DIR/feeds/luci/applications"
     "$OPENWRT_DIR/package/network/utils"
+    "$OPENWRT_DIR/package/network/config"
     "$OPENWRT_DIR/feeds/packages/utils"
     "$OPENWRT_DIR/feeds/packages/net"
 )
